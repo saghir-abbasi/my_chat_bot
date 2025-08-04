@@ -1,0 +1,15 @@
+
+[project]
+name = "chat_bot_combined"
+version = "0.1.0"
+description = "Chainlit + FastAPI in one Hugging Face Space"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "chainlit",
+    "httpx"
+]
+
+[tool.chainlit]
+main = "src/chat_bot/app.py"
